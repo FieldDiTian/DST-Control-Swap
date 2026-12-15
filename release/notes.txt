@@ -1,0 +1,5 @@
+交换控制权 / Control Swap 0.2.0
+
+双方确认后可以接手彼此正在操作的角色，支持地表、洞穴和跨层交换。控制权在重登后保留。使用 Tab 或 /swaplist 选择玩家，/swapcancel 取消邀请。
+
+Two players can take control of each other's survivors, including across the surface and caves. Control persists after reconnecting. Select a player in Tab or use /swaplist. Cancel an invitation with /swapcancel.

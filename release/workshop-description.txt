@@ -1,0 +1,33 @@
+你在地表控制威尔逊，朋友在洞穴控制薇洛。交换控制权后，你接着用薇洛探索洞穴，朋友留在地表操作威尔逊。两名角色都留在原地。
+
+威尔逊已经花掉材料、还没放下的灭火器，现在由朋友操控威尔逊来放。薇洛的制作栏里不会凭空多出一台灭火器，也不会学会它的配方。
+
+[h2]怎么交换控制权[/h2]
+1. 房主启用模组。专服需要在地表和洞穴都启用，所有玩家使用同一版本。
+2. 按 Tab，在对方名字旁的「更多操作」里选「交换控制权」并确认。如果对方在另一层，输入 [b]/swaplist[/b] 选人。
+3. 对方在 30 秒内选中你并确认。输入 [b]/swapcancel[/b] 可以取消邀请。
+
+下线、重登和进出洞穴都不会自动换回。想重新控制原来的角色，双方再交换一次即可。四人局里，A 和 B、C 和 D 可以各自交换。每人同时只能参加一组。
+
+[h2]角色会保留什么[/h2]
+角色保留生命值、手持工具、装备、背包和物品、已学配方、待放建筑和已点亮的技能。账号经验、地图探索进度和管理员权限仍归各自的玩家。
+
+角色皮肤和穿搭会按部位记录。游戏会核实接手账号的使用权限，没有授权的部位暂时显示默认外观。原搭配会保留到有权限的玩家接手，或有人在衣柜中修改该部位。
+
+请双方先复活、下船、下坐骑，放下重物和鼠标上的物品，等动作结束后再确认。跨洞穴时会有原版加载画面，不能携带禁止跨层的物品。重要存档建议先备份。
+
+[h2]Control Swap[/h2]
+You're playing Wilson on the surface and your friend is playing Willow in the caves. After you both confirm, you take control of Willow where she stands. Your friend takes over Wilson and can place the Ice Flingomatic he prepared. Willow gets neither a second machine nor the recipe.
+
+[b]How to swap control[/b]
+1. Enable the mod on the host and use the same version on every client. Dedicated servers need it on both shards.
+2. Hold Tab, open More Actions on the other player's row and choose Swap control. Use [b]/swaplist[/b] to find someone on the other shard.
+3. Have them select you and confirm within 30 seconds. Type [b]/swapcancel[/b] to cancel an invitation.
+
+Control persists after cave travel and reconnects. To switch back, agree to another swap. Several pairs can arrange separate swaps at the same time.
+
+Health, equipped gear, backpack contents, learned recipes, unplaced structures and active skills stay with each survivor. Map exploration, account XP and admin permissions stay with each player. DST checks each cosmetic slot. Unavailable pieces use the default appearance until an eligible player takes control or someone edits that slot at a wardrobe.
+
+Both players must be alive, on foot, on land and idle. Put down heavy loads and cursor items first. Crossing shards uses a normal loading screen and checks for items that cannot travel. Back up important saves before trying the mod.
+
+[url=https://github.com/FieldDiTian/DST-Control-Swap]源代码和测试说明 / Source and tests[/url]
